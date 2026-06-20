@@ -1,0 +1,16 @@
+{
+  "name": "property-price-predictor-backend",
+  "version": "1.0.0",
+  "description": "Express API for Dire Dawa property price prediction",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "pg": "^8.13.0"
+  }
+}
